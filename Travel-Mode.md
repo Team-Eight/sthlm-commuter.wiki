@@ -10,3 +10,10 @@
 * site/TransportMode.java
 * service/DataMigrationService.java
 * utils/LegUtil.java
+* utils/ViewHelper.java
+* utils/ChangeRouteTimeActivity.java
+* utils/DeparturesAdepter.java
+* utils/DeparturesActivity.java
+* utils/FavoritesFragent.java
+* utils/PlannerFragment.java
+* utils/UriLauncherActivity.java
