@@ -1,1 +1,0 @@
-* [Home](https://github.com/Team-Eight/sthlm-commuter/wiki)
